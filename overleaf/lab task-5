@@ -10,6 +10,7 @@
 
 \begin{document}
 
+
 \begin{titlepage}
 \centering
 
@@ -43,7 +44,7 @@ Compiler: pdfLaTeX
 \vspace{1cm}
 
 \textbf{Latex Code Link:}\\
-\url{https://www.overleaf.com/your-link}
+\url{https://github.com/CodeByRafi/lab-task-5}
 
 \vfill
 
@@ -120,12 +121,12 @@ The system consists of data input, preprocessing, feature extraction, model trai
 The Random Forest algorithm achieved the highest accuracy among all models.
 
 \textbf{Project Code Link:}\\
-\url{https://github.com/yourrepository}
+\url{https://github.com/CodeByRafi/PrepMateAI}
 
 \section{Conclusion}
 Machine learning techniques can effectively identify fake news by analyzing textual patterns. The system shows promising performance.
 
-% ---------------- References ----------------
+
 
 \section{References}
 
