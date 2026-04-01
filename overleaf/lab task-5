@@ -14,6 +14,19 @@
 \begin{titlepage}
 \centering
 
+% Logo
+\includegraphics[width=0.55\textwidth]{varsity.png}
+\vspace{0.5cm}
+
+
+\vspace{0.5cm}
+
+\vspace{1cm}
+
+{\Huge \textbf{Lab Report}}
+
+\vspace{1cm}
+
 \textbf{\Large Lab Task-5}
 
 \vspace{2cm}
@@ -33,26 +46,26 @@ Section: C\\
 Computer Science and Engineering\\
 Metropolitan University Bangladesh
 
-\vspace{2cm}
-\newpage
-
-\textbf{Software Used:}\\
-Operating System: Ubuntu\\
-LaTeX Editor: Overleaf\\
-Compiler: pdfLaTeX
-
-\vspace{1cm}
-
-\textbf{Latex Code Link:}\\
-\url{https://github.com/CodeByRafi/lab-task-5}
-
 \vfill
 
 \end{titlepage}
+
+% ---------------- Software Page ----------------
 \newpage
 
+\section*{Software Used}
+\begin{itemize}
+\item Operating System: Ubuntu
+\item LaTeX Editor: Overleaf
+\item Compiler: pdfLaTeX
+\end{itemize}
 
+\section*{Latex Code Link}
+\url{https://github.com/CodeByRafi/lab-task-5}
 
+\newpage
+
+% ---------------- Main Content ----------------
 \maketitle
 
 \tableofcontents
@@ -126,8 +139,7 @@ The Random Forest algorithm achieved the highest accuracy among all models.
 \section{Conclusion}
 Machine learning techniques can effectively identify fake news by analyzing textual patterns. The system shows promising performance.
 
-
-
+% ---------------- References ----------------
 \section{References}
 
 \begin{enumerate}
